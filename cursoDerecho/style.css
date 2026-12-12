@@ -1,0 +1,59 @@
+body {
+	background-color: #FFFFCC;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 24px;
+	color: #336699;
+	background-image: url(fondo3.jpg);
+	background-repeat: repeat;
+}
+.text {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	line-height: 20px;
+	font-weight: normal;
+	text-decoration: none;
+	background-color: none;
+	letter-spacing: normal;
+	text-align: justify;
+}
+
+td, th {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	line-height: 20px;
+	color: #336699;
+	vertical-align: top;
+	text-align: center;
+	border: none;
+}
+
+form {
+	background-color: #CCCC99;
+}
+
+a {
+	font-size: 12px;
+	color: #336600;
+}
+
+a:link {
+	font-style: normal;
+	color: #FF6600;
+}
+
+a:visited {
+	text-decoration: none;
+	color:#9900CC;
+}
+
+a:hover {
+	text-decoration: none;
+	color:#000066;
+}
+
+a:active {
+	text-decoration: none;
+	color:#0099CC;
+}
